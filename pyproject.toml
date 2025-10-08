@@ -1,0 +1,26 @@
+[project]
+name = "mbtimodel"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "beichenstanly",email = "zhengxgen@163.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "xlwings (>=0.33.15,<0.34.0)",
+    "networkx (>=3.5,<4.0)",
+    "matplotlib (>=3.10.6,<4.0.0)",
+    "scipy (>=1.16.2,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[[tool.poetry.source]]
+name = "mirrors"
+url = "https://mirrors.tuna.tsinghua.edu.cn/pypi/web/simple/"
+priority = "primary"
+
